@@ -1,0 +1,83 @@
+{
+ "seed": 20261123,
+ "n_records": 480,
+ "n_event_groups": 478,
+ "merged_groups": {
+  "0cc309ad864622e119b95983e707343f": 2,
+  "f55524d99d5ca0eaa1f812b0a83b1026": 2
+ },
+ "giant_cluster": "59aecfac97",
+ "giant_size": 279,
+ "test_D_clusters": [
+  "0178bc4f5f",
+  "155191d9e3",
+  "3d6015326c",
+  "6823291926",
+  "6a70e98ea8",
+  "6efc46be92",
+  "765621b0b5",
+  "79a4028334",
+  "7c981dd812",
+  "7dac8bbf9f",
+  "96e6fc648a",
+  "a3648ddaac",
+  "b765a5b2d9",
+  "bed28988be",
+  "c80be98e05",
+  "c8b26ca961",
+  "cb3ccb1ac7",
+  "ce8ba22b23",
+  "d2c9600980",
+  "df608db39e",
+  "e0e181dd53",
+  "e3db947462",
+  "f1d8b31090",
+  "fe36a72ba2"
+ ],
+ "partition_counts": {
+  "dev": 342,
+  "test_D": 80,
+  "test_R": 58
+ },
+ "partition_class_records": {
+  "dev": {
+   "class_1": 124,
+   "class_2": 88,
+   "class_3": 82,
+   "complete_5": 322
+  },
+  "test_D": {
+   "class_1": 32,
+   "class_2": 21,
+   "class_3": 28,
+   "complete_5": 72
+  },
+  "test_R": {
+   "class_1": 20,
+   "class_2": 17,
+   "class_3": 15,
+   "complete_5": 57
+  }
+ },
+ "partition_n_calib": {
+  "dev": 37,
+  "test_D": 24,
+  "test_R": 10
+ },
+ "test_R_giant_share": 0.7241379310344828,
+ "dev_fold_sizes": {
+  "0": 69,
+  "1": 68,
+  "2": 68,
+  "3": 69,
+  "4": 68
+ },
+ "budget_event_groups": {
+  "10": 27,
+  "25": 68,
+  "50": 136,
+  "100": 273
+ },
+ "sha256_splits": "e6eb0a9146c6bcc8bbdad2fb6b627c8331d9556abca281461a2508012e70dba3",
+ "sha256_budgets": "9bd6a50ea548638f5b1effadabd92a1aea63cb43baf59c5d34a8316922191369"
+}

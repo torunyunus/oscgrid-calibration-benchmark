@@ -1,0 +1,26 @@
+{
+  "i5": {
+    "test_D": {
+      "windows": 2748,
+      "records": 72,
+      "calibration_groups": 17
+    },
+    "test_R": {
+      "windows": 2489,
+      "records": 57,
+      "calibration_groups": 9
+    }
+  },
+  "i8": {
+    "test_D": {
+      "windows": 3347,
+      "records": 80,
+      "calibration_groups": 24
+    },
+    "test_R": {
+      "windows": 2700,
+      "records": 58,
+      "calibration_groups": 10
+    }
+  }
+}

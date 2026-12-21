@@ -1,0 +1,8 @@
+window_id,record_id,calib,ML1,ML2,ML3
+example_a:255,a,g1,1,0,0
+example_a:319,a,g1,1,0,1
+example_a:383,a,g1,0,1,0
+example_b:255,b,g1,0,1,1
+example_c:255,c,g2,0,1,0
+example_d:255,d,g3,0,0,1
+example_d:319,d,g3,1,0,0

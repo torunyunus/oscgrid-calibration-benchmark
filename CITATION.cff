@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: Cite this version when reusing the splits, evaluator or aggregate results.
+title: OscGrid Calibration-Group Holdout Benchmark
+type: software
+version: 2.0.0
+authors:
+  - given-names: Muhammed Musab
+    family-names: Bayat
+    orcid: https://orcid.org/0000-0002-4631-6516
+  - given-names: Yunis
+    family-names: Torun
+    orcid: https://orcid.org/0000-0002-6187-0451
+  - given-names: Mikail
+    family-names: Pürlü
+    orcid: https://orcid.org/0000-0002-1194-3931
+keywords:
+  - OscGrid
+  - power-system oscillograms
+  - calibration-group holdout
+  - multi-label evaluation

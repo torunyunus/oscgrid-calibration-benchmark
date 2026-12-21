@@ -1,0 +1,209 @@
+{
+  "source": {
+    "figshare_doi": "10.6084/m9.figshare.28465427.v6",
+    "figshare_file_id": 60075722,
+    "archive_name": "labeled.7z",
+    "archive_md5": "3d2f87a3d3092bcd7e5c6011c37d8bc3",
+    "csv_sha256": "fa3c891163c27880296c240b77c1d23d2ce41be36858ca233f774be9e86f1854"
+  },
+  "audited_commit": "4cbdf81f9a05f646b5e4ee508e273a7b8e92b056",
+  "split": {
+    "train": {
+      "rows": 722721,
+      "blocks": 984,
+      "files": 671,
+      "rows_from_cross_split_files": 224279,
+      "fraction_rows_from_cross_split_files": 0.3103258380481541,
+      "target_rows": {
+        "0": 336955,
+        "1": 33654,
+        "2": 236859,
+        "3": 115253
+      }
+    },
+    "val": {
+      "rows": 120316,
+      "blocks": 204,
+      "files": 186,
+      "rows_from_cross_split_files": 63135,
+      "fraction_rows_from_cross_split_files": 0.5247431763024036,
+      "target_rows": {
+        "0": 56104,
+        "1": 5592,
+        "2": 39444,
+        "3": 19176
+      }
+    },
+    "test": {
+      "rows": 361183,
+      "blocks": 484,
+      "files": 396,
+      "rows_from_cross_split_files": 157997,
+      "fraction_rows_from_cross_split_files": 0.4374430690259508,
+      "target_rows": {
+        "0": 168406,
+        "1": 16795,
+        "2": 118400,
+        "3": 57582
+      }
+    }
+  },
+  "overlap_by_group_key": {
+    "file_name": {
+      "unique_groups": 916,
+      "pairwise_overlap_group_counts": {
+        "train_val": 111,
+        "train_test": 209,
+        "val_test": 61
+      },
+      "groups_present_in_multiple_splits": 293,
+      "train": {
+        "groups": 671,
+        "groups_present_in_other_splits": 276,
+        "groups_exclusive_to_split": 395,
+        "rows_from_cross_split_groups": 224279,
+        "fraction_rows_from_cross_split_groups": 0.3103258380481541,
+        "rows_exclusive_to_split": 498442,
+        "fraction_rows_exclusive_to_split": 0.6896741619518458
+      },
+      "val": {
+        "groups": 186,
+        "groups_present_in_other_splits": 128,
+        "groups_exclusive_to_split": 58,
+        "rows_from_cross_split_groups": 63135,
+        "fraction_rows_from_cross_split_groups": 0.5247431763024036,
+        "rows_exclusive_to_split": 57181,
+        "fraction_rows_exclusive_to_split": 0.4752568236975963
+      },
+      "test": {
+        "groups": 396,
+        "groups_present_in_other_splits": 226,
+        "groups_exclusive_to_split": 170,
+        "rows_from_cross_split_groups": 157997,
+        "fraction_rows_from_cross_split_groups": 0.4374430690259508,
+        "rows_exclusive_to_split": 203186,
+        "fraction_rows_exclusive_to_split": 0.5625569309740491
+      },
+      "test_vs_train": {
+        "test_groups_seen_in_train": 209,
+        "test_groups_not_seen_in_train": 187,
+        "test_rows_from_groups_seen_in_train": 148103,
+        "fraction_test_rows_from_groups_seen_in_train": 0.41004975317221465,
+        "test_rows_from_groups_not_seen_in_train": 213080,
+        "fraction_test_rows_from_groups_not_seen_in_train": 0.5899502468277854,
+        "seen_target_rows": {
+          "0": 57862,
+          "1": 14506,
+          "2": 28629,
+          "3": 47106
+        },
+        "unseen_target_rows": {
+          "0": 110544,
+          "1": 2289,
+          "2": 89771,
+          "3": 10476
+        },
+        "fraction_target_rows_retained_as_unseen": {
+          "0": 0.6564136669714856,
+          "1": 0.13629056266746056,
+          "2": 0.7582010135135135,
+          "3": 0.18193185370428258
+        }
+      },
+      "test_vs_all_other_splits": {
+        "test_groups_exclusive_to_test": 170,
+        "test_rows_exclusive_to_test": 203186,
+        "fraction_test_rows_exclusive_to_test": 0.5625569309740491,
+        "exclusive_target_rows": {
+          "0": 103184,
+          "1": 1284,
+          "2": 88242,
+          "3": 10476
+        },
+        "fraction_target_rows_retained_as_exclusive": {
+          "0": 0.6127097609348836,
+          "1": 0.07645132479904733,
+          "2": 0.7452871621621622,
+          "3": 0.18193185370428258
+        }
+      }
+    },
+    "source_recording_id": {
+      "unique_groups": 451,
+      "pairwise_overlap_group_counts": {
+        "train_val": 133,
+        "train_test": 229,
+        "val_test": 105
+      },
+      "groups_present_in_multiple_splits": 301,
+      "train": {
+        "groups": 390,
+        "groups_present_in_other_splits": 279,
+        "groups_exclusive_to_split": 111,
+        "rows_from_cross_split_groups": 478925,
+        "fraction_rows_from_cross_split_groups": 0.6626692734817446,
+        "rows_exclusive_to_split": 243796,
+        "fraction_rows_exclusive_to_split": 0.3373307265182553
+      },
+      "val": {
+        "groups": 162,
+        "groups_present_in_other_splits": 155,
+        "groups_exclusive_to_split": 7,
+        "rows_from_cross_split_groups": 101738,
+        "fraction_rows_from_cross_split_groups": 0.8455899464742844,
+        "rows_exclusive_to_split": 18578,
+        "fraction_rows_exclusive_to_split": 0.15441005352571563
+      },
+      "test": {
+        "groups": 283,
+        "groups_present_in_other_splits": 251,
+        "groups_exclusive_to_split": 32,
+        "rows_from_cross_split_groups": 259924,
+        "fraction_rows_from_cross_split_groups": 0.7196462734957072,
+        "rows_exclusive_to_split": 101259,
+        "fraction_rows_exclusive_to_split": 0.28035372650429286
+      },
+      "test_vs_train": {
+        "test_groups_seen_in_train": 229,
+        "test_groups_not_seen_in_train": 54,
+        "test_rows_from_groups_seen_in_train": 232210,
+        "fraction_test_rows_from_groups_seen_in_train": 0.6429150873656845,
+        "test_rows_from_groups_not_seen_in_train": 128973,
+        "fraction_test_rows_from_groups_not_seen_in_train": 0.3570849126343156,
+        "seen_target_rows": {
+          "0": 119699,
+          "1": 15824,
+          "2": 49581,
+          "3": 47106
+        },
+        "unseen_target_rows": {
+          "0": 48707,
+          "1": 971,
+          "2": 68819,
+          "3": 10476
+        },
+        "fraction_target_rows_retained_as_unseen": {
+          "0": 0.28922366186477916,
+          "1": 0.05781482584102411,
+          "2": 0.5812415540540541,
+          "3": 0.18193185370428258
+        }
+      },
+      "test_vs_all_other_splits": {
+        "test_groups_exclusive_to_test": 32,
+        "test_rows_exclusive_to_test": 101259,
+        "fraction_test_rows_exclusive_to_test": 0.28035372650429286,
+        "exclusive_target_rows": {
+          "0": 33969,
+          "2": 67290
+        },
+        "fraction_target_rows_retained_as_exclusive": {
+          "0": 0.20170896523876822,
+          "1": 0.0,
+          "2": 0.5683277027027027,
+          "3": 0.0
+        }
+      }
+    }
+  }
+}
