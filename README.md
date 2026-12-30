@@ -80,4 +80,4 @@ The first command requires the original stored CNN probability arrays. The secon
 
 ## Attribution and distribution
 
-The package contains derived split identifiers and aggregate results. See [release terms](RELEASE_TERMS.md) for attribution, scope and current distribution status. The checksum ledger records the contents of this snapshot.
+Original software is available under [MIT](LICENSE). Derived manifests, aggregate results and synthetic examples are available under [CC BY 4.0](DATA_LICENSE.md). See the [attribution and release terms](RELEASE_TERMS.md) for the upstream data credits. The checksum ledger records the contents of this snapshot. [Version 2.0.0](https://github.com/torunyunus/oscgrid-calibration-benchmark/releases/tag/v2.0.0)

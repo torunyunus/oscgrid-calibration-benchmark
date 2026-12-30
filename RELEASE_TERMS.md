@@ -1,6 +1,6 @@
 # Attribution and release status
 
-This is a local release candidate. The project authors will confirm the licence for original code and derived manifests and select the archive destination before distribution.
+The original benchmark software is available under the [MIT licence](LICENSE). The benchmark's derived split and budget manifests, aggregate results and synthetic examples are available under [CC BY 4.0](DATA_LICENSE.md). Source datasets retain their original licences.
 
 The derived assignments reference OscGrid version 6 by Aleksey Evdakov, Andrey Makoldin, Aleksandr Kovalenko, Galina Filatova and Andrey Yablokov, as credited in the Figshare record. Cite that release and its Scientific Data descriptor. The assignment tables add event-group membership, partition, development-fold and budget selections to the source identifiers. Raw waveforms, original labelled exports, original per-window predictions, caches and weights are external. [Descriptor](https://doi.org/10.1038/s41597-026-06587-8) [Pinned data release](https://doi.org/10.6084/m9.figshare.28465427.v6)
 
